@@ -1,0 +1,13 @@
+# Ignorar arquivo .env
+.env
+
+# Ignorar pasta __pycache__ (gerada pelo Python)
+__pycache__/
+
+# Ignorar arquivos .pyc e .pyo
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar arquivos de sistema
+.DS_Store
